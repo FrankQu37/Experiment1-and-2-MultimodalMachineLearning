@@ -1,0 +1,7 @@
+torch==2.10.0
+transformers==4.57.6
+PyMuPDF>=1.26.7,<2.4
+numpy>=1.26
+Pillow>=11
+huggingface-hub>=0.34,<1.0
+qdrant-client==1.16.2

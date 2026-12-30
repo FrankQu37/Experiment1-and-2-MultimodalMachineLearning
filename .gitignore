@@ -1,0 +1,21 @@
+# Original data and local model files stay on this computer.
+/Experiment1/Experiment1_Image/
+/Experiment2/models/
+/Experiment2/data/
+/Experiment2/.venv/
+/Experiment2/.index/
+
+# Python caches and local configuration.
+**/__pycache__/
+**/.pytest_cache/
+**/.cache/
+*.py[cod]
+**/.env
+**/.env.*
+!**/.env.example
+
+# OS files, logs and temporary Word files.
+**/.DS_Store
+**/Thumbs.db
+**/~$*
+*.log
